@@ -1,0 +1,16 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Humlabo · förenklad ikon (små ytor): tjockare linjer, inga ögon -->
+  <rect width="48" height="48" rx="11" fill="#2F5D51"/>
+  <path d="M11 22.5 L24 11 L37 22.5 V34.5 a4 4 0 0 1 -4 4 H15 a4 4 0 0 1 -4 -4 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linejoin="round"/>
+  <g transform="translate(24 29.5)">
+    <ellipse cx="-4.6" cy="-5.4" rx="5" ry="3" fill="#FFFFFF" transform="rotate(-26 -4.6 -5.4)"/>
+    <ellipse cx="4.6" cy="-5.4" rx="5" ry="3" fill="#FFFFFF" transform="rotate(26 4.6 -5.4)"/>
+    <circle cx="0" cy="0" r="7" fill="#E8A657"/>
+    <g clip-path="url(#c1)">
+      <rect x="-8" y="-3.4" width="16" height="2.9" fill="#2F5D51"/>
+      <rect x="-8" y="1.6" width="16" height="2.9" fill="#2F5D51"/>
+    </g>
+    <clipPath id="c1"><circle cx="0" cy="0" r="7"/></clipPath>
+  </g>
+</svg>
